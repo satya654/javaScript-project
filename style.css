@@ -1,0 +1,55 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.age-calculator {
+
+    padding: 3rem;
+    width: 400px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    border-radius: 5px;
+
+}
+
+h1 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 1rem;
+}
+
+.dob-calculator{
+    width: 10rem;
+    height: 2rem;
+    margin-bottom: 1rem;
+    border: 0px;
+    
+}
+
+.calculator-btn .btn{
+    width: 10rem;
+    height: 2rem;
+     margin-bottom: 1rem;
+     font-size: 18px;
+     background-color: green;
+     color: white;
+     border-radius: 5px;
+     cursor: pointer;
+     
+}
